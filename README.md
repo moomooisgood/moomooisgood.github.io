@@ -31,7 +31,7 @@ tools/check-site.py                         링크·id·태그 점검
 | --- | --- |
 | 한 줄 소개 | `index.html`의 `.hero` (`.lead`) |
 | 프로필 요약 | `index.html`의 `<aside class="brief">` |
-| 숫자로 보는 경험 | `index.html`의 `.kpis` (자료에 있는 수치만 적었습니다) |
+| 한눈에 보는 핵심 경험 | index.html 의 .kpis (카드마다 제목 .k-t, 설명 .k-d, 구분 표시 .k-s) |
 | 대표 사례 카드 | `index.html`의 `#work` |
 | 사례 상세 | `projects/*/index.html` (`#summary`, `.blk` 블록, `#limits`, `.toc`) |
 | 핵심 역량 | `index.html`의 `#strengths` |

@@ -677,3 +677,8 @@ video.deck-layer{background:#111}
 .deck-patch.foc{transform-origin:50% 100%}
 .deck-patch.held{z-index:2}
 .deck-patch.pop{transform-origin:50% 50%}
+
+/* 한눈에 보는 핵심 경험: 숫자 대신 문장으로 보여 주는 카드 */
+.k-t{display:block;font-size:17px;font-weight:700;letter-spacing:-.025em;line-height:1.45;color:var(--text);word-break:keep-all}
+.k-d{display:block;font-size:13.5px;line-height:1.6;color:var(--text-2);margin-top:6px;word-break:keep-all}
+@media (max-width:1080px){.k-t{font-size:16px}}
