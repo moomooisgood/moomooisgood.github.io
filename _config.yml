@@ -1,0 +1,5 @@
+# GitHub Pages(Jekyll) 빌드 설정. 배포 방식은 그대로(main 브랜치 루트)이고, 공개 사이트에서 뺄 파일만 적는다.
+exclude:
+  - README.md
+  - tools/
+  - scripts/
