@@ -13,7 +13,7 @@
  const reduce={matches:false};
  const $=s=>root.querySelector(s);
  const stage=$('.deck-stage'),frame=$('.deck-frame'),count=$('.deck-count'),title=$('.deck-title'),steps=$('.deck-steps'),bar=$('.deck-progress i'),play=$('.deck-play'),tabs=[...root.querySelectorAll('.deck-chapters button')];
- const src=p=>`${base}p${String(p).padStart(3,'0')}.svg`;
+ const src=p=>`${base}p${String(p).padStart(3,'0')}.${data.ext||'webp'}`;
  const A=data.anim||{};const pad=p=>String(p).padStart(3,'0');
  const FX=data.fx||{};const sprites=new Map();const spr=n=>{if(!sprites.has(n)){const im=new Image();im.src=base+n;sprites.set(n,im);}return sprites.get(n);};
  const total=S.length;let i=0,j=0,timer=null,busy=false;

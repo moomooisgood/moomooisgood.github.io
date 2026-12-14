@@ -587,8 +587,8 @@ video.deck-layer{background:#111}
 .cover-tags:last-child{margin:0}
 .cover-k8s{background:#f3f6fd}.cover-k8s img{height:58%;bottom:21%;right:24px;object-fit:contain}
 .cover-linux{background:#f0f7f4}.cover-linux img{right:10px}
-.cover-migration{background:#f3f6fd}.cover-monitoring{background:#eef7f2}.cover-terraform{background:#f5f2fd}
-.cover-migration .cover-copy,.cover-monitoring .cover-copy,.cover-terraform .cover-copy{max-width:52%}
+.cover-ops{background:#f3f6fd}.cover-sdn{background:#eef3f8}.cover-net{background:#f1f4f8}
+.cover-ops .cover-copy,.cover-sdn .cover-copy,.cover-net .cover-copy{max-width:36%}
 .cover-k8s .cover-copy,.cover-linux .cover-copy{max-width:56%}
 .case-card:hover .cover img,.other:hover .cover img{transform:scale(1.03)}
 .other.has-cover{padding-top:0}
