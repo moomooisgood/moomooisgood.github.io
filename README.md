@@ -14,7 +14,7 @@
 ```
 index.html                                  홈 화면
 404.html                                    없는 주소 화면
-projects/daegu-cloud-operations/            국가정보자원관리원 대구센터 클라우드 운영 (OpenStack)
+projects/daegu-cloud-operations/            국가정보자원관리원 대구센터 클라우드 운영 (OpenStack, Ansible)
 projects/sdn-openstack-b2b-cloud/           SDN 기반 OpenStack 클라우드·보안 모니터링 (발표 자료 16장)
 projects/network-separation/                업무망/인터넷망 분리 사업 (제안서 13장)
 assets/covers/                              사례 카드 표지 이미지
